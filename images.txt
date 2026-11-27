@@ -1,6 +1,2 @@
-gitlab/gitlab-ee:19.5.8-ee.0
-gitlab/gitlab-ee:19.6.1-ee.0
-
-
-
-
+gcc:12-bookworm
+node:20-bookworm-slim 
