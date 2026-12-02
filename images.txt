@@ -1,2 +1,1 @@
-gcc:12-bookworm
-node:20-bookworm-slim 
+nginx:1.31-alpine-perl
